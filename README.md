@@ -22,12 +22,12 @@
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Activity & Tech Stack
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=avdhootnavghane0009&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=avdhootnavghane0009&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avdhootnavghane0009&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
