@@ -1,66 +1,50 @@
 <div align="center">
 
-# Hey There! I'm Avdhoot Navghane
+<!-- Header Banner (Capsule Render - Dark Cyber Aesthetic) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Avdhoot%20Navghane&fontSize=46&fontColor=00f5d4&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20AI%20Product%20Builder%20%7C%20Software%20Developer&descAlignY=60&descSize=17&descColor=e0fbfc" width="100%" />
 
-### `「 B.Tech CSE Student • Builder • AI & Product Explorer 」`
+> **Hey There!, I am Avdhoot Navghane**
 
-[![GitHub](https://img.shields.io/badge/GitHub-avdhootnavghane0009-181717?style=for-the-badge&logo=github)](https://github.com/avdhootnavghane0009)
-[![Open to Collab](https://img.shields.io/badge/Status-Open%20to%20Collaborate-00C853?style=for-the-badge)](#collaboration)
+### `「 Computer Science Engineering Student building AI-driven products, structured research systems, and scalable software 」`
 
-**Start Here:** [Featured Work](#builder-hub) • [Tech Stack](#tech-stack) • [Collaboration](#collaboration) • [Contact](#contact)
+<p>
+  <a href="https://github.com/avdhootnavghane0009">
+    <img src="https://img.shields.io/badge/GitHub-avdhootnavghane0009-0d1117?style=for-the-badge&logo=github&logoColor=00f5d4" alt="GitHub" />
+  </a>
+  <a href="#-avdhoot-system-portal">
+    <img src="https://img.shields.io/badge/Profile_Repo-Active-0d1117?style=for-the-badge&logo=git&logoColor=00f5d4" alt="Profile Repo" />
+  </a>
+  <a href="#-collaboration">
+    <img src="https://img.shields.io/badge/Status-Open_to_Collaboration-0d1117?style=for-the-badge&logo=hackthebox&logoColor=00f5d4" alt="Open to Collaboration" />
+  </a>
+</p>
+
+<!-- Start Here Control Surface -->
+**[ 🚀 Start Here](#-avdhoot-system-portal) &nbsp;|&nbsp; [🧪 Labs & Projects](#-projects--tracks) &nbsp;|&nbsp; [📊 Vital Statistics](#-vital-statistics) &nbsp;|&nbsp; [🤝 Collaboration](#-collaboration) &nbsp;|&nbsp; [📫 Contact](#-contact)**
 
 </div>
 
----
+<!-- Neon Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## Builder Hub
-
-| Track | Focus | Highlights |
-| :--- | :--- | :--- |
-| **Product & AI** | **Dream Path AI** | Product architecture, workflows, and early-stage prototyping |
-| **Applied Systems** | **AgriTech & Crop Systems** | Collaborative team work focused on crop & agricultural data/logic |
-| **Research & Docs** | **Structured Research** | Multi-topic synthesis, structured notes, and clear technical writing |
-
----
-
-## Tech Stack
-
-<!-- Replace or trim badges to match your active repositories -->
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-
----
-
-## Stats & Activity
+## ⚡ Avdhoot System Portal
 
 <div align="center">
 
-<!-- Replace USERNAME with avdhootnavghane0009 once public repos are active -->
-<img src="https://github-readme-stats.vercel.app/api?username=avdhootnavghane0009&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=avdhootnavghane0009&theme=tokyonight" alt="GitHub Streak" />
+| 🧠 **Dream Path Lab** | 🌱 **AgriTech Forge** | 📚 **Research & Docs Core** |
+| :---: | :---: | :---: |
+| *AI Product Architecture & Workflows* | *Crop & Grains Management Systems* | *Multi-Topic Synthesis & Technical Specs* |
+| [![Explore](https://img.shields.io/badge/Enter_Lab-00f5d4?style=flat-square&logo=rocket&logoColor=0d1117)](#-projects--tracks) | [![Explore](https://img.shields.io/badge/Enter_Forge-00bbf9?style=flat-square&logo=leaf&logoColor=0d1117)](#-projects--tracks) | [![Explore](https://img.shields.io/badge/Enter_Core-9b5de5?style=flat-square&logo=gitbook&logoColor=ffffff)](#-projects--tracks) |
 
 </div>
 
----
-
-## Collaboration
-
-I'm open to collaborating on:
-* Software & CS engineering projects and pull-request workflows
-* Early-stage AI product ideas and rapid prototypes
-* Data-backed research, structured documentation, and team builds
-
----
-
-## Contact
-
-* **GitHub:** [github.com/avdhootnavghane0009](https://github.com/avdhootnavghane0009)
-* **LinkedIn / Portfolio:** *Add your links here*
-
----
-
-<div align="center">
-  <sub>Building, iterating, and shipping one commit at a time. Star ⭐ repos you find useful!</sub>
-</div>
+<!-- System Core Status Panel -->
+```text
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  SYSTEM CORE // AVDHOOT-OS v1.0                                              │
+├──────────────────────────────────────────────────────────────────────────────┤
+│  • Role        : B.Tech Computer Science & Engineering (1st Year)            │
+│  • Active Node : Dream Path AI — Product Design, Research & Prototyping      │
+│  • Workflow    : Git Version Control • Pull Requests • Structured Docs       │
+│  • Location    : India (IST / UTC+5:30)                                      │
+└──────────────────────────────────────────────────────────────────────────────┘
